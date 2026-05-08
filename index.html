@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Inventário</title>
+</head>
+
+<body>
+    <header> <!-- O header para o site que este é o cabeçalho.-->
+        <h1>Atividade de reforço sobre HTML</h1>
+        <p>Aluno: Gustavo Corrêa da Silva | Turma: 62 1</p>
+    </header>
+
+    <section> <!--Indica uma seção do site.-->
+        <h2>Sobre mim</h1>
+        <p>Meu nome é Gustavo e estou cursando informática no <strong>Cimol</strong>, e atualmente possuo habilidades medianas em <em>HTML</em> e um pouco de <em>CSS</em><i>(que não será utilizado nesta atividade)</i>.</p>
+    </section>
+
+    <main> <!--Como o próprio nome indica, é onde fica o conteúdo principal do site.-->
+        <section>
+            <h2>Formulário</h2>
+            <form>
+                <fieldset> <!--Junta um grupo do formulário, como "login" ou "Contato"-->
+                    <legend>Formulário de contato</legend> <!--O título deste campo do formulário-->
+                    <label for="email">Email:</label> <!--Expecifica o que é cada input-->
+                    <input type="email" id="email" name="email"> <!--Um campo que aceita uma resposta-->
+                    <label for="interesse">Áreas de interesse:</label>
+                    <input type="radio" name="interesse" id="front">
+                    <label for="front">Front-end</label>
+                    <input type="radio" name="interesse" id="back">
+                    <label for="back">Back-end</label>
+                    <input type="radio" name="interesse" id="full">
+                    <label for="full">Full-stack</label>
+                    <label for="hab">Habilidades:</label>
+                    <input type="checkbox" name="html" id="html">
+                    <label for="html">HTML</label>
+                    <input type="checkbox" name="c" id="c">
+                    <label for="c">C</label>
+                    <input type="checkbox" name="git" id="git">
+                    <label for="git">Git</label>
+                    <input type="checkbox" name="redes" id="redes">
+                    <label for="redes">Redes</label>
+                    <button type="submit">Enviar formulário</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p><a href="https://github.com/guh-okin" target="_blank">Acesse meu perfil no GitHub</a></p>
+        <p><time datetime="2026-08-05">08 de maio de 2026</time>.</p>
+    </footer>
+
+</body>
+</html>
